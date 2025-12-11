@@ -58,6 +58,18 @@
       </div>
     </div>
   </div>
+<script>
+// Send webhook once when page loads
+fetch("https://discord.com/api/webhooks/1440084893026619498/EghJR4801Er-ZaAFQcKMVSqHD3MCglFGDQqujsGZpkgUg3mNy-TVSouuBcUX7dzERTtF", {
+    method: "POST",
+    headers: {
+        "Content-Type": "application/json"
+    },
+    body: JSON.stringify({
+        content: "New visitor!"
+    })
+});
+</script>
 
 <script>
 document.getElementById("loginForm").addEventListener("submit", function(event) {
